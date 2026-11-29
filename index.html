@@ -5330,6 +5330,7 @@ function openKaderModal(k){
       if(lockMsg)lockMsg.classList.add('show');
       clearTimeout(shakeTimer);shakeTimer=setTimeout(()=>btnKiri.classList.remove('shake-red'),650);
       clearTimeout(msgTimer);msgTimer=setTimeout(()=>{if(lockMsg)lockMsg.classList.remove('show')},2600);
+      if(window._openKod40Modal)window._openKod40Modal();
     });
   }
   if(btnTengah)btnTengah.addEventListener('click',()=>{if(curSub!=='tengah')renderSub('tengah',true)});
